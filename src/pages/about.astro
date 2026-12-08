@@ -1,11 +1,17 @@
 ---
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GridLayout from '../layouts/GridLayout.astro';
 import SectionLayout from '../layouts/SectionLayout.astro';
 import SectionHeader from '../components/ui/SectionHeader.astro';
 import AboutMe from '../components/sections/AboutMe.astro';
+import PSP from '../components/sections/PSP.astro';
+import ItemsShowcase from '../components/ui/ItemsShowcase.astro';
+import HeroStatement from '../components/ui/HeroStatement.astro';
 import Signature from '../components/ui/Signature.astro';
+
+import ArrowLink from "../components/ui/ArrowLink.astro";
+import ImageExpandOnScroll from '../components/ui/ImageExpandOnScroll.astro';
 
 const title = "about — oswaldo de los santos (@byoswwwaldo)";
 const description = "Learn more about Oswaldo de los Santos, his background, and the story behind this portfolio.";
@@ -18,61 +24,68 @@ import walter from '../assets/walter.jpg';
 import whale from '../assets/whele.jpg';
 import mount from '../assets/mount_fuji.jpg';
 import example from '../assets/example.webp';
+import andrea from '../assets/andrea-1.jpg';
+import linkedin from '../assets/media/self/c_grayscale.jpg';
+
+// const optimizedBackground = await getImage({ src: mount, format: 'webp', quality: 100 });
+const optimizedBackground = {
+    src: '',
+    attributes: { width: 16, height: 9 },
+};
 ---
 
 <BaseLayout title={title} description={description}>
-    <div class="about-me">
+    <div class="about-me">  
 
-        
-        <SectionLayout firstLayout={true} noMargins={true}>
-            <section class="hero">
+        <!-- ? Previously kept at backgroundHeight: 250dvh -->
+        <SectionLayout class="hero-wrapper" background={optimizedBackground} backgroundHeight="110vh" noSpacing={true}>
+                <section class="hero">
 
-                <Image class="hero__image" src={mount} alt="I am just a fih!"></Image>
-                <div class="hero__text">
-                    <AboutMe />
-                    <p> I'm Oswaldo — a Full Stack Software Engineer based in New York.  </p>
-                </div>
-            </section>
+                    <Image class="hero__portrait" src={linkedin} alt="I am just a fih!"></Image>
+
+                    <div class="hero__text">
+                        <h1 class="hero__text__header"> 
+                            <span> About </span>
+                            <span> The Dev </span>
+                        </h1>
+
+                        <p class="hero__text__body">
+                            I am a software engineer interested in cloud infrastructure, edge computing, distributed and backend systems. I enjoy learning and exploring concepts like web performance, systems design and software architecture.
+                        </p>
+
+                        <p class="hero__text__body">
+                            Currently engineering nonprofit business solutions @ Nunchi Health and sharpening my Python, data structures and systems design skills. 
+                        </p>
+
+                        <p class="hero__text__body">
+                            Outside of software, I like to go for midnight runs, video edit and write. I also have a randomly reoccuring addiction to chess every once in awhile.
+                        </p>
+
+                        <p class="hero__text__body">
+                            I'm seeking Summer 2027 SWE internships & apprenticeships (backend, full-stack, or forward deployed).
+                        </p>
+
+                        <div class="hero__text__btns">
+                            <ArrowLink href="/gallery">Gallery</ArrowLink>
+                            <ArrowLink href="/writing">Writing</ArrowLink>
+                            <!-- <ArrowLink href="https://www.youtube.com/@oswwwaldo" external>Video</ArrowLink> -->
+                        </div>
+                    </div>
+
+                    <!--                     
+                    <div class="hero__paragraph">
+                        <p>
+                            Two years of shipping across the stack, from system architecture down to the last pixel of the interface. Start with the work, or get to know me first.
+                        </p>
+                        <div class="hero__paragraph__links">
+                            <a> Thoughts </a>
+                            <a> Other stuff </a>
+                        </div>
+                    </div> 
+                    -->
+                </section>               
         </SectionLayout>
-        <style lang="scss">
-            .full {
-                width: 100%;
-                height: 50%;
-            }
-
-            .hero {
-                color: var(--secondary-color);
-                position: relative;
-
-                &__image {
-                    width: 100%;
-                    height: 100%;
-                }
-
-                &__text {
-                    position: absolute;
-                    top: 20%;
-                    left: 10%;
-                    color: var(--secondary-color);
-
-                    width: 50%;
-
-                    
-                    & p {
-                        font-family: var(--font-body);
-                        font-size: var(--font-size-md);
-                    }
-                }
-            }
-        </style>
-       
-
-
-
-        <SectionLayout firstLayout={true} justifyCentered={true}>
-            <AboutMe />
-        </SectionLayout>
-
+ 
         <SectionLayout justifyCentered={true}>
             <div class="intro">
                 <Image class="intro__image" src={throne} alt="I am just a fih!"></Image>
@@ -93,7 +106,6 @@ import example from '../assets/example.webp';
             </div>
         </SectionLayout>
         
-
         <GridLayout>
             <div class="section">
                 <div class="section__gallery">
@@ -127,24 +139,158 @@ import example from '../assets/example.webp';
                 </div>
             </div>
         </GridLayout>
-        <!-- 
+        
+        <SectionLayout noSpacing={true} margin={''}>
+            <PSP />
+        </SectionLayout>
+
         <SectionLayout>
             <div class="section">
-                <h1> Some other things I like to work on... </h1>
+                <h1> Some other things I like to work on. (scroll expand component)</h1>
+                <Image class="section__cover" src={mug} alt="I am just a fih!"></Image>
+                <ImageExpandOnScroll 
+                    class="section__cover"    
+                    src={mug}
+                    alt="I am just a fih"/>
             </div>
         </SectionLayout> 
-        -->
+
+        <SectionLayout noSpacing={false} margin={'5vw'}>
+            <ItemsShowcase />
+        </SectionLayout>
+
+        <SectionLayout firstLayout={true} justifyCentered={true}>
+            <h1 style="color: var(--secondary-color)"> People that inspire me </h1>
+            <h1 style="color: var(--secondary-color)"> Books I recommend </h1>
+        </SectionLayout>
+
+
+
+        <SectionLayout noSpacing={true} margin={'15vw 12.5vw'}>
+            <HeroStatement />
+        </SectionLayout>
 
         <Signature/>
     </div>
 </BaseLayout>
 
 
-<style lang="scss">
-    .about-me {
-        // display: flex;
-        // flex-direction: column;
-        // gap: 5vh;
+<style lang="scss" define:vars={{ heroRatio: optimizedBackground.attributes.height / optimizedBackground.attributes.width }}>
+
+    .about-me {        
+        display: flex;
+        flex-direction: column;
+        gap: 5vh;
+    }
+
+    .hero {
+        color: var(--secondary-color);
+        position: relative;
+        width: 100%;
+
+        // keep the hero at the image's original height so the % offsets below don't shift
+        // when the background section gets taller
+        height: calc(100vw * var(--heroRatio));
+
+        margin: 0 var(--grid-margin);
+        padding: 0 clamp(1.25rem, 3vw, 2rem);
+
+        &__background {
+            width: 100%;
+            height: 250%;
+        }
+
+        &__portrait {
+            position: absolute;
+            top: 10%;
+            // left: 40%;
+            left: 33.33%;
+
+            width: 612px;
+            height: 680px;
+
+            width: 0px;
+            height: 680px;
+            animation: expandWidth 2s ease-out forwards;
+
+            object-fit: cover;
+
+            &__image {
+                background: white;
+            }
+
+            @keyframes expandWidth {
+                to {
+                    width: 700px;
+                }
+            }
+        }
+
+        &__paragraph { 
+            position: absolute;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            top: 50%;
+            left: 50%;
+            
+            top: 40%;
+            left: 35%;
+            
+            width: 30%;
+            &__links {
+                display: flex;
+                align-items: center;
+                gap: 2rem;
+            }
+        }
+
+        &__text {
+            position: absolute;
+            position: relative;
+            top: 17.5%;
+            // left: 10%;
+            // color: var(--secondary-color);
+
+            width: 30%;
+
+            &__eyebrow {
+                font-size: var(--font-size-md);
+            }
+
+            &__header {
+                display: flex;
+                flex-direction: column;
+                font-size: var(--font-size-2xl);
+
+                span {
+                    font-family: inherit;
+                    font-size: inherit
+                }
+            }
+
+            &__heading {
+                font-family: var(--font-heading);
+                font-size: var(--font-size-3xl);
+            }
+            
+            &__body {
+                font-family: var(--font-body);
+                font-size: var(--font-size-base);
+                margin-bottom: 1rem;
+            }
+
+            &__btns {
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-start;
+                gap: 2rem;
+                width: 100%;
+
+                margin-top: 3.5rem;
+            }
+        }
     }
 
     .intro {
@@ -180,6 +326,13 @@ import example from '../assets/example.webp';
 
         height: 125dvh;
         width: 100%;
+
+        &__cover {
+            background: white;
+            object-fit: cover;
+            width: 100%;
+            height: 50%;
+        }
 
         &__content {
             display: flex;
@@ -254,6 +407,7 @@ import example from '../assets/example.webp';
 
                 width: 36%;
                 right: 7.5%;
+                right: 17.5%;
                 top: 55%;
                 // right: 15%;
             }
