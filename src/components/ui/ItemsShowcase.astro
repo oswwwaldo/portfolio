@@ -1,0 +1,112 @@
+---
+import { Image } from 'astro:assets';
+
+import fih from '../../assets/fih.jpg';
+import throne from '../../assets/throne.jpg';
+import uwu from '../../assets/uwu.jpg';
+import mug from '../../assets/mug.jpg';
+import sigma from '../../assets/sigma.jpg';
+import walter from '../../assets/walter.jpg';
+import whale from '../../assets/whele.jpg';
+import mount from '../../assets/mount_fuji.jpg';
+import example from '../../assets/example.webp';
+
+
+---
+
+<div class="section">
+    <div class="articles">
+        <div class="articles__item">
+            <p class="articles__item__header"> Running </p>
+            <div class="articles__item__photo">
+                <Image class="articles__item__photo__img" src={whale} alt="I am just a fih!"></Image>
+            </div>
+            <p class="articles__item__caption">A tangent on systems design </p>
+        </div>
+        <div class="articles__item">
+            <p class="articles__item__header"> Video </p>
+            <div class="articles__item__photo">
+                <Image class="articles__item__photo__img" src={whale} alt="I am just a fih!"></Image>
+            </div>
+            <p class="articles__item__caption">A tangent on systems design </p>
+        </div>
+        <div class="articles__item">
+            <p class="articles__item__header"> Writing </p>
+            <div class="articles__item__photo">
+                <Image class="articles__item__photo__img" src={whale} alt="I am just a fih!"></Image>
+            </div>
+            <p class="articles__item__caption">A tangent on systems design </p>
+        </div>
+        <div class="articles__item">
+            <p class="articles__item__header"> Explaining the OSI model </p>
+            <div class="articles__item__photo">
+                <Image class="articles__item__photo__img" src={whale} alt="I am just a fih!"></Image>
+            </div>
+            <p class="articles__item__caption">A tangent on systems design </p>
+        </div>
+        <div class="articles__item">
+            <p class="articles__item__header"> Designing and developing my portfolio </p>
+            <div class="articles__item__photo">
+                <Image class="articles__item__photo__img" src={whale} alt="I am just a fih!"></Image>
+            </div>
+            <p class="articles__item__caption">My favorite corner of the internet  </p>
+        </div>
+        <div class="articles__item">
+            <p class="articles__item__header"> Debugging the US Federal Government </p>
+            <div class="articles__item__photo">
+                <Image class="articles__item__photo__img" src={whale} alt="I am just a fih!"></Image>
+            </div>
+            <p class="articles__item__caption">A  breakdown of a bug I found on ai.gov </p>
+        </div>
+    </div>
+</div>
+<style lang="scss">
+    @use '../../styles/variables.scss' as *;
+
+    .section {
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: flex-end;   
+        color: var(--secondary-color);
+        padding-bottom: 2rem;
+        margin-bottom: 10rem;
+
+        height: 125dvh;
+        width: 100%;
+    }
+
+    .articles {
+        display: flex;
+        flex-flow: row wrap;
+        gap: 1rem;
+        width: 100%;
+        height: 100%;
+        gap: 1rem;
+        row-gap: 5rem;
+
+        &__item {
+            display: flex;
+            flex-flow: column nowrap;
+            flex: 25%;
+            height: max-content;
+
+
+            &__header {
+                margin: 1rem 0;
+            }
+
+            &__photo {
+                height: 70dvh;
+                &__img {
+                    object-fit: cover;
+                    height: 100%;
+                }
+            }
+
+            &__caption {
+                display: none;
+            }
+        }
+    }
+
+</style>
