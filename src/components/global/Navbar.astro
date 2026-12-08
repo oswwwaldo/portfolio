@@ -4,9 +4,9 @@ import ThemeIcon from '../ui/ThemeIcon.astro';
 import Watermark from '../ui/Watermark.astro';
 import Hamburger from './Hamburger.astro';
 
-interface Props {
+export interface Props {
     isSticky?: boolean,
-    isTransparent?: boolean
+    isTransparent?: boolean,
 }
 
 const { isSticky = true, isTransparent = false } = Astro.props
