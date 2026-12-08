@@ -1,12 +1,17 @@
 ---
-import Navbar from "./Navbar.astro";
+// import { Navbar, type Props } from "./Navbar.astro"; // inline type qualifiers
 
-const pageSettings: Record<string, object> = {
-    '/about': { isTransparent: true }
+import Navbar from './Navbar.astro';
+import type { Props } from './Navbar.astro';
+
+const pageSettings: Record<string, Props> = {
+    'about': { isTransparent: true },
+    '': { isTransparent: true}
 }
 
-const navbarSettings = pageSettings[Astro.url.pathname]
+const navbarSettings = pageSettings[Astro.url.pathname.replaceAll('/', '')] ?? {}
 
+// <p style="color: white"> {Astro.url.pathname} </p>
 ---
 
 <Navbar {...navbarSettings} />
