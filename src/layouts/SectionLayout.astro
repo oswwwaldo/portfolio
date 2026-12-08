@@ -1,34 +1,63 @@
 ---
 import type { GetImageResult } from 'astro';
-
+// import { undefined } from 'astro:schema';
 
 interface Props {
+    class?: string;
+    style?: string;
+    margin?: string;
     noMargins?: boolean;
+    padding?: string;
     noPadding?: boolean;
     topPadding?: boolean;
     noSpacing?: boolean;
     justifyCentered?: boolean;
     firstLayout?: boolean;
     background?: GetImageResult;
+    backgroundHeight?: string;
 }
 
 const { 
+    class: className,
+    margin = null,
     noMargins: propNoMargins = false, 
+    padding = null, 
     noPadding: propNoPadding = false, 
     topPadding = false,
     noSpacing = false,
     justifyCentered = false, 
     firstLayout = false, 
-    background = null 
+    background = null,
+    backgroundHeight = null,
 } = Astro.props;
+
+// with backgroundHeight, the section uses that height and the image covers it (cropping the sides)
+// without it, the section keeps the image's own aspect ratio
+const backgroundSizing = backgroundHeight
+    ? `height: ${backgroundHeight};
+       background-size: cover;
+       background-position: top center;`
+    : `background-size: 100% auto;
+       aspect-ratio: ${background?.attributes.width} / ${background?.attributes.height};`;
+
+const backgroundStyle = background
+    ? `background-image: url(${background.src});
+       background-repeat: no-repeat;
+       ${backgroundSizing}`
+    : undefined;
+
+const marginInjection = margin ? `margin: ${margin};` : undefined;
+const paddingInjection = padding ? `padding: ${padding};` : undefined;
+
+const inlineStyles = ([backgroundStyle, marginInjection, paddingInjection].filter(Boolean)).join()
 
 const noMargins = noSpacing || propNoMargins;
 const noPadding = noSpacing || propNoPadding;
 
 ---
 <section 
-    class:list={['section', { 'no-margins': noMargins, 'no-padding': noPadding, 'top-padding': topPadding, 'centered': justifyCentered, 'starter': firstLayout, }]}
-    style={background ? `background-image: url(${background.src});` : undefined}>
+    class:list={['section', className, { 'no-margins': noMargins, 'no-padding': noPadding, 'top-padding': topPadding, 'centered': justifyCentered, 'starter': firstLayout, }]}
+    style={inlineStyles}>
     <slot />
 </section>
 
