@@ -3,16 +3,9 @@ import { defineConfig, envField } from 'astro/config';
 import icon from 'astro-icon';
 import sitemap from "@astrojs/sitemap"; 
 
-const getSiteUrl = () => {
-    if (process.env.WORKERS_CI_BRANCH === 'main') {
-        return 'https://oswwwaldo.com';
-    }
-    return 'http://localhost:4321';
-};
-
 // https://astro.build/config
 export default defineConfig({
-    site: getSiteUrl(),
+    site: 'https://oswwwaldo.com',
     integrations: [icon(), sitemap()],
     trailingSlash: 'never',    
     env: {
