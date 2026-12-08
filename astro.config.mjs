@@ -14,7 +14,7 @@ const getSiteUrl = () => {
 export default defineConfig({
     site: getSiteUrl(),
     integrations: [icon(), sitemap()],
-    trailingSlash: 'ignore',    
+    trailingSlash: 'never',    
     env: {
         schema: {
             YT_DATA_API_KEY: envField.string({ context: "server", access: "secret" }),
