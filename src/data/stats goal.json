@@ -1,0 +1,10 @@
+[
+  { "id": "requests", "figure": "10000000+", "caption": "Requests Served", "tooltip": "GOAL, 2028-29." },
+  { "id": "throughput", "figure": "100000+", "caption": "Ops Per Second", "tooltip": "GOAL, 2028: Redis clone, rewritten." },
+  { "id": "latency", "figure": "20ms", "caption": "p95 Latency", "tooltip": "GOAL, 2028." },
+  { "id": "cache", "figure": "95%", "caption": "Cache Hit Rate", "tooltip": "GOAL, 2028: up from 7% in Dec 2026." },
+  { "id": "uptime", "figure": "99.99%", "caption": "Service Uptime", "tooltip": "GOAL: measured over a full year." },
+  { "id": "downloads", "figure": "5000+", "caption": "Weekly Downloads", "tooltip": "GOAL, 2028-29: my open source rate limiter." },
+  { "id": "open-source", "figure": "50", "caption": "OSS PRs Merged", "tooltip": "GOAL, 2029." },
+  { "id": "savings", "figure": "$250000", "caption": "Yearly Cost Savings", "tooltip": "GOAL, 2029+: infrastructure costs cut at work." }
+]

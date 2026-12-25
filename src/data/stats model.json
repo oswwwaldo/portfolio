@@ -1,0 +1,6 @@
+[
+  { "id": "requests", "figure": "2000000+", "caption": "Requests Served", "tooltip": "GOAL, Dec 2027: total across every site I run." },
+  { "id": "throughput", "figure": "25000+", "caption": "Ops Per Second", "tooltip": "GOAL, summer 2027: my Redis clone, with a public benchmark." },
+  { "id": "latency", "figure": "45ms", "caption": "p95 Latency", "tooltip": "GOAL, spring 2027: my rate limiter on Cloudflare Workers." },
+  { "id": "open-source", "figure": "10", "caption": "OSS PRs Merged", "tooltip": "GOAL, Dec 2027: including one at Cloudflare or Fastly." }
+]
