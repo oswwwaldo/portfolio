@@ -7,12 +7,16 @@ import Hamburger from './Hamburger.astro';
 export interface Props {
     isSticky?: boolean,
     isTransparent?: boolean,
+    trackTime?: boolean,
 }
 
-const { isSticky = true, isTransparent = false } = Astro.props
+const { isSticky = true, isTransparent = false, trackTime = false } = Astro.props
 ---
 
-<div class:list={['wrapper', { 'is-sticky': isSticky }, { 'is-transparent': isTransparent}]} id="nav-wrapper">
+<div 
+    class:list={['wrapper', { 'is-sticky': isSticky }, { 'is-transparent': isTransparent}]}
+    id="nav-wrapper"
+    data-track-time={String(trackTime)}>
     <div class="nav-wrapper" id="navbar">
         <div class="nav-logo">
             <a class="nav-logo__title label" id="site-name" href="/"> oswwwaldo </a>
@@ -230,6 +234,8 @@ const { isSticky = true, isTransparent = false } = Astro.props
     const menu = document.getElementById('full-menu');
     const siteName = document.getElementById('site-name');
 
+    const shouldTrackTime: boolean = navWrapper?.dataset.trackTime === 'true';
+
     function trackTime() {
         const today = new Date();
         const formattedDate = today.toISOString().split('T')[0];
@@ -268,6 +274,6 @@ const { isSticky = true, isTransparent = false } = Astro.props
 
     document.addEventListener('DOMContentLoaded', (event) => {
         console.log('The DOM is fully loaded and parsed.');
-        trackTime();
+        if (shouldTrackTime) trackTime();
     });
-</script>
+</script>   
