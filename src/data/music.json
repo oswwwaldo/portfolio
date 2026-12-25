@@ -40,7 +40,7 @@
       "videoPos": 4,
       "videoId": "I2_r94MwW18",
       "videoTitle": "Mac DeMarco // \"Ode To Viceroy\"",
-      "videoChannel": "CapturedTracks",
+      "videoChannel": "Captured Tracks",
       "videoThumbnail": "https://i.ytimg.com/vi/I2_r94MwW18/default.jpg",
       "videoThumbnailHigh": "https://i.ytimg.com/vi/I2_r94MwW18/hqdefault.jpg",
       "videoThumbnailMax": "https://i.ytimg.com/vi/I2_r94MwW18/maxresdefault.jpg"
@@ -76,7 +76,7 @@
       "videoPos": 8,
       "videoId": "PIndisFYGB8",
       "videoTitle": "Se Te Olvida",
-      "videoChannel": "RAMONA - Topic",
+      "videoChannel": "Ramona - Topic",
       "videoThumbnail": "https://i.ytimg.com/vi/PIndisFYGB8/default.jpg",
       "videoThumbnailHigh": "https://i.ytimg.com/vi/PIndisFYGB8/hqdefault.jpg",
       "videoThumbnailMax": "https://i.ytimg.com/vi/PIndisFYGB8/maxresdefault.jpg"
@@ -116,6 +116,33 @@
       "videoThumbnail": "https://i.ytimg.com/vi/NacEMgYpzvg/default.jpg",
       "videoThumbnailHigh": "https://i.ytimg.com/vi/NacEMgYpzvg/hqdefault.jpg",
       "videoThumbnailMax": "https://i.ytimg.com/vi/NacEMgYpzvg/maxresdefault.jpg"
+    },
+    {
+      "videoPos": 13,
+      "videoId": "HwPCLag-5jI",
+      "videoTitle": "\"But.. I love her.\" (Moonlight on the River)",
+      "videoChannel": "Muchie",
+      "videoThumbnail": "https://i.ytimg.com/vi/HwPCLag-5jI/default.jpg",
+      "videoThumbnailHigh": "https://i.ytimg.com/vi/HwPCLag-5jI/hqdefault.jpg",
+      "videoThumbnailMax": "https://i.ytimg.com/vi/HwPCLag-5jI/maxresdefault.jpg"
+    },
+    {
+      "videoPos": 14,
+      "videoId": "Ol9a-BcavDs",
+      "videoTitle": "stop trying to control everything and just let go - Moonlight on the river / Mac Demarco",
+      "videoChannel": "yamero",
+      "videoThumbnail": "https://i.ytimg.com/vi/Ol9a-BcavDs/default.jpg",
+      "videoThumbnailHigh": "https://i.ytimg.com/vi/Ol9a-BcavDs/hqdefault.jpg",
+      "videoThumbnailMax": "https://i.ytimg.com/vi/Ol9a-BcavDs/maxresdefault.jpg"
+    },
+    {
+      "videoPos": 15,
+      "videoId": "TPl6KRPKW9o",
+      "videoTitle": "do you dream, elliot? | moonlight on the river",
+      "videoChannel": "cypress",
+      "videoThumbnail": "https://i.ytimg.com/vi/TPl6KRPKW9o/default.jpg",
+      "videoThumbnailHigh": "https://i.ytimg.com/vi/TPl6KRPKW9o/hqdefault.jpg",
+      "videoThumbnailMax": "https://i.ytimg.com/vi/TPl6KRPKW9o/maxresdefault.jpg"
     }
   ],
   "PLUNtUmhxA3zm779NGq3Na99MX7B8L3X3K": [
@@ -139,7 +166,7 @@
     {
       "videoPos": 2,
       "videoId": "KgmLtf5PTAM",
-      "videoTitle": "foda que ela era linda - Pelados (Slowed + Reverb)",
+      "videoTitle": "foda que ela era linda - Pelados【﻿Ｓｌｏｗｅｄ＋Ｒｅｖｅｒｂ】",
       "videoChannel": "turntablesnotheads",
       "videoThumbnail": "https://i.ytimg.com/vi/KgmLtf5PTAM/default.jpg",
       "videoThumbnailHigh": "https://i.ytimg.com/vi/KgmLtf5PTAM/hqdefault.jpg",
@@ -281,6 +308,15 @@
   "PLUNtUmhxA3zlJJrCJmcYWHGB9g4lP0GW5": [
     {
       "videoPos": 0,
+      "videoId": "hFQH5yslcb4",
+      "videoTitle": "// abre tus ojos (1997) — até mais by adorável cliché x video edit",
+      "videoChannel": "Oswaldo",
+      "videoThumbnail": "https://i.ytimg.com/vi/hFQH5yslcb4/default.jpg",
+      "videoThumbnailHigh": "https://i.ytimg.com/vi/hFQH5yslcb4/hqdefault.jpg",
+      "videoThumbnailMax": "https://i.ytimg.com/vi/hFQH5yslcb4/maxresdefault.jpg"
+    },
+    {
+      "videoPos": 1,
       "videoId": "F_fZMTyJso8",
       "videoTitle": "// broken souls (2015) — i want things to be beautiful by devi mccallion x video edit",
       "videoChannel": "Oswaldo",
@@ -289,7 +325,7 @@
       "videoThumbnailMax": "https://i.ytimg.com/vi/F_fZMTyJso8/maxresdefault.jpg"
     },
     {
-      "videoPos": 1,
+      "videoPos": 2,
       "videoId": "uZI2-VFdpaI",
       "videoTitle": "// byzantium (2013) — u,u,d,d,l,r,l,r,a,b,select,start by deftones x video edit",
       "videoChannel": "Oswaldo",
@@ -298,7 +334,7 @@
       "videoThumbnailMax": "https://i.ytimg.com/vi/uZI2-VFdpaI/maxresdefault.jpg"
     },
     {
-      "videoPos": 2,
+      "videoPos": 3,
       "videoId": "D_8JYoeUkZQ",
       "videoTitle": "// the holy mountain (1973) — cry by cigarettes after sex x video edit",
       "videoChannel": "Oswaldo",
@@ -307,7 +343,7 @@
       "videoThumbnailMax": "https://i.ytimg.com/vi/D_8JYoeUkZQ/maxresdefault.jpg"
     },
     {
-      "videoPos": 3,
+      "videoPos": 4,
       "videoId": "8r-gEKemRbA",
       "videoTitle": "// ghost in the shell (1995) — pixelated kisses by joij x video edit",
       "videoChannel": "Oswaldo",
@@ -316,7 +352,7 @@
       "videoThumbnailMax": "https://i.ytimg.com/vi/8r-gEKemRbA/maxresdefault.jpg"
     },
     {
-      "videoPos": 4,
+      "videoPos": 5,
       "videoId": "pqtMwCGz1Kk",
       "videoTitle": "// event horizon (1997) — cannonball (ft. don toliver) by lithe x video edit",
       "videoChannel": "Oswaldo",
