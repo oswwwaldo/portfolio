@@ -13,6 +13,7 @@ interface Props {
   title: string;
   description: string;
   canonical?: string
+  jsonLd?: Record<string, unknown>;
 
   noHeader?: boolean;
   noFooter?: boolean;
@@ -26,6 +27,7 @@ const {
   title,
   description,
   canonical, 
+  jsonLd,
   noBG = false, 
   noHeader = false,
   fullScreen = false,
@@ -50,6 +52,9 @@ const noPageMargin = fullScreen || propNoPageMargin;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL.href} />
+    {jsonLd && (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    )}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="icon" type="image/png" href="/favicon-96x96.png?v=20260808" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260808" />

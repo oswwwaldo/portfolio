@@ -27,14 +27,25 @@ import example from '../assets/example.webp';
 import andrea from '../assets/andrea-1.jpg';
 import linkedin from '../assets/media/self/c_grayscale.jpg';
 
+import { person, SITE } from "../data/person";
+
 // const optimizedBackground = await getImage({ src: mount, format: 'webp', quality: 100 });
 const optimizedBackground = {
     src: '',
     attributes: { width: 16, height: 9 },
 };
+
+const jsonLd: Record<string, unknown> = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: `${SITE}/about`,
+  dateModified: "2026-12-24",
+  mainEntity: person,
+};
+
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
     <div class="about-me">  
 
         <!-- ? Previously kept at backgroundHeight: 250dvh -->
@@ -360,7 +371,7 @@ const optimizedBackground = {
                 width: 100%;
                 height: auto;
                 object-fit: cover;
-                object-position: top;
+                object-position: center;
                 aspect-ratio: 16 / 10;
 
                 position: absolute;
@@ -416,7 +427,7 @@ const optimizedBackground = {
                 &__image {
                     &:nth-of-type(1) {
                         top: 5%;
-                        left: 30%;
+                        left: 15%;
                         width: 25%;
                     }
                     &:nth-of-type(2) {
