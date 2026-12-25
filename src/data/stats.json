@@ -1,26 +1,26 @@
 [
-  {
-    "id": "yoe",
-    "figure": "6+",
-    "caption": "Years of Experience",
-    "tooltip": "Continuous hands-on experience in full-stack development, software engineering, and web technology."
-  },
-  {
-    "id": "hackathons",
-    "figure": "5+",
-    "caption": "Hackathons Won",
-    "tooltip": "Collegiate and open developer hackathons won with competitive tech pitches and working software prototypes."
-  },
-  {
-    "id": "capital-gen",
-    "figure": "$120k+",
-    "caption": "Capital Generated",
-    "tooltip": "Annual recurring grant funding secured to establish brand authority and scale non-profit digital growth initiatives at Nunchi Health"
-  },
-  {
-    "id": "deployed",
-    "figure": "12+",
-    "caption": "Deployed Projects",
-    "tooltip": "Production-ready web applications, client solutions, and tools actively hosted and maintained."
-  }
+    {
+        "id": "requests",
+        "figure": "160k+",
+        "caption": "Monthly Edge Requests",
+        "tooltip": "Requests handled by Cloudflare across three sites I run, Nov 25 to Dec 25, 2026. Includes bots."
+    },
+    {
+        "id": "grant-value",
+        "figure": "$120k",
+        "caption": "Grant Secured",
+        "tooltip": "Up to $10,000 a month in Google Ad Grants search credits, secured for Nunchi Health."
+    },
+    {
+        "id": "impact",
+        "figure": "260k+",
+        "caption": "Lifetime Visits Served",
+        "tooltip": "Visits to the Nunchi Health website since May 2025."
+    },
+    {
+        "id": "hackathons",
+        "figure": "7",
+        "caption": "Hackathons and 3 Wins",
+        "tooltip": "Seven hackathons, three wins, including a winning team at BMCC's Fall 2024 AI Innovation Challenge."
+    }
 ]
