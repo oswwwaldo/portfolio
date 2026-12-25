@@ -10,12 +10,28 @@ import ProjectsList from "../components/sections/ProjectsList.astro";
 import AboutMe from "../components/sections/AboutMe.astro";
 import Contact from "../components/sections/Contact.astro";
         
+import { person, SITE } from "../data/person";
+
 const title = "oswaldo de los santos (@byoswwwaldo) — ✦";
 const description = "Portfolio of Oswaldo de los Santos featuring selected projects, experience highlights, and creative web experiments.";
 // ♪ ♫  𓆝 𓆟 𓆞 ✦
+
+const jsonLd: Record<string, unknown> = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE}/#website`,
+      url: `${SITE}/`,
+      name: person.name,
+      publisher: { "@id": person["@id"] },
+    },
+    person,
+  ],
+};
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
     <div class="portfolio">
         <GridLayout>
             <LandingHero/>
