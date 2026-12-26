@@ -11,6 +11,7 @@ import AboutMe from "../components/sections/AboutMe.astro";
 import Contact from "../components/sections/Contact.astro";
         
 import { person, SITE } from "../data/person";
+import { blexplain } from "../data/blexplain";
 
 const title = "oswaldo de los santos (@byoswwwaldo) — ✦";
 const description = "Portfolio of Oswaldo de los Santos featuring selected projects, experience highlights, and creative web experiments.";
@@ -27,6 +28,7 @@ const jsonLd: Record<string, unknown> = {
       publisher: { "@id": person["@id"] },
     },
     person,
+    blexplain,
   ],
 };
 ---
