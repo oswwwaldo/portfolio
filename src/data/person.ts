@@ -40,6 +40,8 @@ export const person: Person = {
     "Oswaldo Fabrizio Ascencio De Los Santos",
     "oswwwaldo",
     "byoswwwaldo",
+    "ofdelossantosa",
+    "ofdlsa"
   ],
   url: `${SITE}/`,
   image: `${SITE}/oswaldo.png`,
@@ -80,5 +82,7 @@ export const person: Person = {
     "https://www.instagram.com/byoswwwaldo/",
     "https://www.tiktok.com/@byoswwwaldo",
     "https://www.pinterest.com/byoswwwaldo/",
+    "https://pypi.org/user/ofdelossantosa/",
+    "https://gravatar.com/inventive4cb1c49edf",
   ],
 };
