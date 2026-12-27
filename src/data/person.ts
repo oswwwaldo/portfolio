@@ -94,8 +94,18 @@ export const person: Person = {
     },
     {
       "@type": "WebPage",
+      name: "Volunteer with Us — Nunchi Health",
+      url: "https://www.nunchihealth.org/volunteer",
+    },
+    {
+      "@type": "WebPage",
       name: "Fall 2024 AI Innovation Challenge: Winners",
       url: "https://challenge.aitechhub.tech/web/previous_winners/index.php?challenge_id=4",
+    },
+    {
+      "@type": "NewsArticle",
+      name: "From Ideas to AI Solutions: CUNY Innovation Challenge Returns to BMCC",
+      url: "https://www.bmcc.cuny.edu/news/from-ideas-to-ai-solutions-cuny-innovation-challenge-returns-to-bmcc/",
     },
     {
       "@type": "WebPage",
