@@ -4,6 +4,12 @@ interface Thing {
   url?: string;
 }
 
+interface Mention {
+  "@type": "WebPage" | "NewsArticle";
+  name: string;
+  url: string;
+}
+
 interface Person {
   "@type": "Person";
   "@id": string;
@@ -24,6 +30,7 @@ interface Person {
   homeLocation: Thing;
   knowsLanguage: string[];
   knowsAbout: string[];
+  subjectOf: Mention[];
   sameAs: string[];
 }
 
@@ -42,7 +49,7 @@ export const person: Person = {
     "oswwwaldo",
     "byoswwwaldo",
     "ofdelossantosa",
-    "ofdlsa"
+    "ofdlsa",
   ],
   url: `${SITE}/`,
   image: `${SITE}/oswaldo.png`,
@@ -50,11 +57,14 @@ export const person: Person = {
   jobTitle: ["Software Engineer", "Director of Design", "Technical Lead"],
   description:
     "Software engineer in New York City interested in cloud infrastructure, edge computing and backend systems.",
-  award: ["Microsoft Cybersecurity Scholarship"],
+  award: [
+    "Microsoft Cybersecurity Scholarship",
+    "2nd Place, Fall 2024 AI Innovation Challenge (BMCC)",
+  ],
   alumniOf: [
-  { "@type": "Organization", name: "Cognizant" },
-  { "@type": "Organization", name: "BumbleBear Games" },
-],
+    { "@type": "Organization", name: "Cognizant" },
+    { "@type": "Organization", name: "BumbleBear Games" },
+  ],
   memberOf: [
     { "@type": "Organization", name: "Nunchi Health", url: "https://www.nunchihealth.org/" },
     { "@type": "Organization", name: "CodePath", url: "https://www.codepath.org/" },
@@ -76,6 +86,28 @@ export const person: Person = {
     "Software design",
     "Web performance",
   ],
+  subjectOf: [
+    {
+      "@type": "WebPage",
+      name: "Our Team — Nunchi Health",
+      url: "https://www.nunchihealth.org/our-team",
+    },
+    {
+      "@type": "WebPage",
+      name: "Fall 2024 AI Innovation Challenge: Winners",
+      url: "https://challenge.aitechhub.tech/web/previous_winners/index.php?challenge_id=4",
+    },
+    {
+      "@type": "WebPage",
+      name: "CUNY AI Innovation Challenge 2026",
+      url: "https://challenge.aitechhub.tech/web/previous_winners/index.php?challenge_id=6",
+    },
+    {
+      "@type": "WebPage",
+      name: "BMCC Computer Programming Club: About",
+      url: "https://sites.google.com/view/bmcccpc/about",
+    },
+  ],
   sameAs: [
     "https://github.com/oswwwaldo",
     "https://www.linkedin.com/in/oswwwaldo/",
@@ -90,6 +122,6 @@ export const person: Person = {
     "https://www.pinterest.com/byoswwwaldo/",
     "https://pypi.org/user/ofdelossantosa/",
     "https://gravatar.com/inventive4cb1c49edf",
-    "https://theorg.com/org/nunchi-health/person/oswaldo-de-los-santos"
+    "https://theorg.com/org/nunchi-health/person/oswaldo-de-los-santos",
   ],
 };
