@@ -15,10 +15,11 @@ interface Person {
   url: string;
   image: string;
   email: string;
-  jobTitle: string;
+  jobTitle: string[];
   description: string;
   award: string[];
   memberOf: Thing[];
+  alumniOf: Thing[];
   affiliation: Thing[];
   homeLocation: Thing;
   knowsLanguage: string[];
@@ -46,13 +47,18 @@ export const person: Person = {
   url: `${SITE}/`,
   image: `${SITE}/oswaldo.png`,
   email: "hi@oswwwaldo.com",
-  jobTitle: "Software Engineer",
+  jobTitle: ["Software Engineer", "Director of Design", "Technical Lead"],
   description:
     "Software engineer in New York City interested in cloud infrastructure, edge computing and backend systems.",
   award: ["Microsoft Cybersecurity Scholarship"],
+  alumniOf: [
+  { "@type": "Organization", name: "Cognizant" },
+  { "@type": "Organization", name: "BumbleBear Games" },
+],
   memberOf: [
     { "@type": "Organization", name: "Nunchi Health", url: "https://www.nunchihealth.org/" },
     { "@type": "Organization", name: "CodePath", url: "https://www.codepath.org/" },
+    { "@type": "Organization", name: "ColorStack", url: "https://www.colorstack.org/" },
     { "@type": "Organization", name: "All Tech Is Human", url: "https://alltechishuman.org/" },
   ],
   affiliation: [
@@ -84,5 +90,6 @@ export const person: Person = {
     "https://www.pinterest.com/byoswwwaldo/",
     "https://pypi.org/user/ofdelossantosa/",
     "https://gravatar.com/inventive4cb1c49edf",
+    "https://theorg.com/org/nunchi-health/person/oswaldo-de-los-santos"
   ],
 };
